@@ -30,7 +30,9 @@ jobs:
       - name: Run tests
         run: npm test
       - name: Output information
-        run: echo "..."
+        run: |
+          echo "DB Username: ${{ env.MONGODB_USERNAME }}"
+          echo "DB Password: $MONGODB_PASSWORD"
   deploy:
     needs: test
     runs-on: ubuntu-latest
