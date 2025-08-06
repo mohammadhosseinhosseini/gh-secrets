@@ -33,6 +33,7 @@ jobs:
         run: |
           echo "DB Username: ${{ env.MONGODB_USERNAME }}"
           echo "DB Password: $MONGODB_PASSWORD"
+          echo "DB name: ${{ env.MONGODB_DB_NAME }}"
   deploy:
     needs: test
     runs-on: ubuntu-latest
